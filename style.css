@@ -1,0 +1,57 @@
+#заголовок {
+    text-align: center;
+    color: black; 
+}
+
+body {
+    font-family: poppins, sans-serif;
+}
+
+#природа {
+    font-size: 25px;
+    color: black; 
+}
+
+#горы {
+    img {
+        float: right;
+        margin-left: 20px;
+    }
+    font-size: 25px;
+}
+
+#водоемы {
+    font-size: 25px;
+}
+
+#sonkol { 
+    font-size: 25px;
+}
+
+#sonkul {
+    img {
+        float: right;
+        margin-left: 20px;
+    }
+    font-size: 25px;
+}
+
+#растения {
+    font-size: 25px;
+}
+
+#aygul {
+    img {
+        float: right;
+        margin-left: 20px;
+    }
+    font-size: 25px;
+}
+
+#животные {
+    font-size: 25px;
+}
+
+Body {
+    font-size: 25px;
+}
